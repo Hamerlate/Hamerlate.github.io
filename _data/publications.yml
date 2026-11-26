@@ -14,6 +14,13 @@
   year: 2025
   featured: true
 
+- title: "Joule is FLOP: Optimizing Tensor-Core Kernels Beyond Latency Hiding at the GPU Power Wall"
+  venue_short: "arXiv"
+  venue_full: 'arXiv preprint <a href="https://arxiv.org/pdf/2611.32440">arXiv:2611.32440</a>, 2026'
+  authors: 'Taowen Liu<sup>*</sup>, <strong>Zhiwen Mo</strong><sup>*</sup>, Hongxiang Fan, Aaron Zhao<br><em>(&#42;Equal contribution)</em>'
+  year: 2026
+  featured: true
+
 - title: "TileSight: A First-Principles Tile-Centric Analytical GPU Performance Model from Cores to Clusters"
   code_url: "https://github.com/tile-ai/TileSight"
   venue_short: "arXiv"
