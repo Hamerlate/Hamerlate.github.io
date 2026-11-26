@@ -52,7 +52,7 @@
   year: 2027
   featured: true
 
-- title: "Fasttts: Accelerating test-time scaling for edge LLM reasoning"
+- title: "FastTTS: Accelerating test-time scaling for edge LLM reasoning"
   venue_short: "ASPLOS"
   venue_full: "The31st ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS'26), 2026"
   authors: "Hao (Mark) Chen, <strong>Zhiwen Mo</strong>, Guanxi Lu, Shuang Liang, Lingxiao Ma, Wayne Luk, Hongxiang Fan"
