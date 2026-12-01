@@ -304,6 +304,7 @@ Email: [zhiwen.mo25@ic.ac.uk](mailto:zhiwen.mo25@ic.ac.uk)
 
 ## Academic Service
 
+- **Student TPC**: ISCA 2027
 - **Reviewer**: NeurIPS 2026, ACL ARR 2026
 - **Artifact Evaluation Reviewer**: MICRO 2026
 
